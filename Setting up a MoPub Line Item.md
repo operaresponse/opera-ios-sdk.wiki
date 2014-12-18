@@ -19,7 +19,7 @@ default sizes for mobile: 320x50, 300x250
 default sizes for tablet: 300x250, 728x90
 
 **Interstitial Setup**
-- Custom class name for Banner Ads: **ORMediaworksInterstitialCustomEvent**
+- Custom class name for Interstitial Ads: **ORMediaworksInterstitialCustomEvent**
 - Custom data for Interstitial Ads: 
 ```json
     {
