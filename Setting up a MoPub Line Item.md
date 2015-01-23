@@ -2,7 +2,7 @@
 
 Line items are used to connect your order to your ad units, and invoke the Opera Response SDK. You can set up a line item when you [create your order](https://github.com/operaresponse/opera-ios-sdk/wiki/Create-an-Order-in-MoPub) or you can add a line item through your existing order's detail page, like the illustration above.
 
-![](http://assets.omp.me/documentation/lineitems_1.png)
+![](http://i.imgur.com/P0j0jFc.png)
 To set up a MoPub line item to work with Opera Response, first set **Type & Priority** to "Network". This will reveal the interface in  shown above. Then you can set **Network** to your Custom Native Network and configure **Custom Class** and **Data** with the following:
 
 **Banner & MREC Setup**
